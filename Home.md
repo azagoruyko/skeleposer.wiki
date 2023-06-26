@@ -6,6 +6,8 @@ It's especially good for game engines and real time graphics. It can be adapted 
 
 ![image](https://github.com/azagoruyko/skeleposer/assets/9614751/93fda593-7993-4457-a36d-aa72737dff18)
 
+Youtube: https://www.youtube.com/watch?v=yBulcW3-WS4
+
 ## Features
 Skeleposer supports a lot of cool features that make the working process nice:
 * **UI is very similar to Shape Editor**.
