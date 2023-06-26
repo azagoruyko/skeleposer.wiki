@@ -7,13 +7,15 @@ In order to make it work, add the content of `UE5Plugin` folder to your UE proje
 
 ## Basic workflow
 General approach for working with Skeleposer in Unreal Engine.
-1. Export poses to a json file within Skeleposer Editor in Maya.
-2. Place the exported file to a Content folder of your UE project.   
-3. Create Skeleposer node in Control Rig in Unreal Engine and set poses file.<br>
-   **The file path must be relative to a Content folder of your project! (e.g. poses/man.json)**
-4. Add poses and set corresponding weights.
 
-Skeleposer can activate Morph targets!
-If your skeletal mesh has morphs named like poses, then those morphs are activated along with corresponding poses. 
+1. Import FBX asset as Skeletal Mesh.
+2. Create Control Rig for the asset.
+3. Import the skeleton and curves to the Control Rig.
+4. Create Skeleposer node and attach your json file exported from `Skeleposer Editor`.
+5. Define poses you want to be activated.
+6. Turn on _Use Morph Targets_ if you want automatic morph target activation by Skeleposer.
+Morph target names should be the same as the poses which activate them (e.g. leftEyeOpen pose and morph target).
+
+Next time you need updated poses in Unreal Engine, just re-export json or FBX file.
 
 Skeleposer Reference for Unreal Engine on youtube: https://www.youtube.com/watch?v=z9SL326wLk0
