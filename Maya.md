@@ -1,15 +1,16 @@
 ## Installation
-In order to compile the Skeleposer plugin for Maya you need: **Visual Studio**, **CMake** and **Maya Devkit** for version you want to compile.
+Predefined module is available in `mayaModule` folder. It contains `Skeleposer Editor` and the plugin compiled for Maya 2019-2024. <br>
+Just put the content to your `MAYA_MODULE_PATH` (like `My documents/maya/modules`) and load `skeleposer.mll` from Plugin Manager in Maya.
 
-Devkit can be found on Autodesk official website: [https://www.autodesk.com/developer-network/platform-technologies/maya](https://www.autodesk.com/developer-network/platform-technologies/maya)
-
-## Running
-Once the plugin is compiled, load it in Plugin Manager and then run the following python script:
+Once the module is loaded, run the following python script to show `Skeleposer Editor` window:
 ```python
 import skeleposerEditor
 skeleposerEditor.skeleposerWindow.show()  
 ```
-Don't forget to add `skeleposerEditor` folder to your scripts path (or with `sys.path.append`).
+
+### Compile from scratch
+You need **Visual Studio**, **CMake** and **Maya Devkit** for version you want to compile for.<br>
+Devkit can be found on Autodesk official website: [https://www.autodesk.com/developer-network/platform-technologies/maya](https://www.autodesk.com/developer-network/platform-technologies/maya)
 
 ## Basic workflow
 
