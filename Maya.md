@@ -14,7 +14,7 @@ Don't forget to add `skeleposerEditor` folder to your scripts path (or with `sys
 ## Basic workflow
 
 1. Create a skeleton for your mesh and skin it as usual.
-2. With `Skeleposer Editor` add Skeleposer node and add joints to it.
+2. With `Skeleposer Editor` create Skeleposer node and add joints to it.
 3. Start adding poses and paint skin weights at the same time.
 4. Refine poses, add corrective or inbetween poses when needed.
 5. Once done, add blend shapes for specified poses if required (e.g. maintain volume).
