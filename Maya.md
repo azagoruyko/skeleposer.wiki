@@ -24,4 +24,10 @@ If you need to work with Skeleposer in engines, do the following:
 1. Export data to a json file within `Skeleposer Editor` (context menu `File -> Save`).
 2. Export your mesh to FBX with morph targets.
 
+## Splitting poses
+TODO
+
+## Layering
+TODO
+
 Skeleposer Reference for Maya on youtube: https://www.youtube.com/watch?v=A_Lm9DGlcpE
