@@ -47,3 +47,5 @@ Skeleposer supports a lot of cool features that make the working process nice:
 Actually the whole facial rig can be just as simple as a sequence of poses. <br>
 Skeleposer can be transferred into another character as the topology doesn't matter and initial bones positions can easily be adjusted without breaking the system.
 
+## Versions
+Currently no versions established. The core is stable (used in production) and can be considered as v1.0.0. UI is changing quite often and doesn't corrupt anything. If something incompatible published, the major version will be increased (e.g. v2.0.0).
