@@ -37,7 +37,7 @@ There are some other nodes provided by the plugin.
 ## Splitting poses
 You can create a complex pose and then get smaller poses from it by 'subtracting' unnecessary bones. It's called splitting and can be found on Split tab in `Skeleposer Editor`. Pattern/value pair specifies what each pose takes from the parent pose. Pattern matches bone names and value is the bone weight.
 
-![image](https://github.com/azagoruyko/skeleposer/assets/9614751/81208691-4f65-429d-acea-6b4da4c7140d)
+![splitting](https://github.com/azagoruyko/skeleposer/assets/9614751/81797e13-dac9-451d-962b-1fb09f550cd9)
 
 If you specify a blendShape node, then blend shape targets are also be split into smaller targets by each pose's influence.<br>
 To make this work make sure that blend shape targets' names match Skeleposer poses' names.
