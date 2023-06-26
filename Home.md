@@ -46,5 +46,5 @@ Skeleposer supports a lot of cool features that make the working process nice:
 ## Skeleposer in Maya
 Go [here](https://github.com/azagoruyko/skeleposer/wiki/Maya) for more information.
 
-## Skeleposer Unreal Engine
+## Skeleposer in Unreal Engine
 Go [here](https://github.com/azagoruyko/skeleposer/wiki/Unreal-Engine) for more information.
