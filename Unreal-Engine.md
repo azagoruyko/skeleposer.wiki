@@ -3,7 +3,7 @@ Skeleposer works as a Control Rig node in Unreal Engine.
 ![skel](https://user-images.githubusercontent.com/9614751/211027037-a869ba58-f1bd-4b78-8d97-8d11f77689ca.PNG)
 
 ## Installation
-In order to make it work, add the content of `UE5Plugin` folder to your UE project's plugin folder. Unreal will build the plugin when you open your project next time. The plugin should compile on UE 4.27 and above, where Control Rig is available.
+In order to make it work, add the content of `UE5Plugin` folder to your UE project's plugin folder. Unreal will build the plugin when you open your project next time. The plugin should compile on UE 4.27 and above, where Control Rig is available. Once the plugin is built, load it in from plugins window in Unreal Engine.
 
 ## Basic workflow
 General approach for working with Skeleposer in Unreal Engine.
