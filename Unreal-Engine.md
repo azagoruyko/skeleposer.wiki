@@ -19,3 +19,5 @@ Morph target names should be the same as the poses which activate them (e.g. lef
 Next time you need updated poses in Unreal Engine, just re-export json or FBX file.
 
 Skeleposer Reference for Unreal Engine on youtube: https://www.youtube.com/watch?v=z9SL326wLk0
+
+Example UE project: https://drive.google.com/file/d/164A19G5XSre006YTnZ2A36FBAkE0OLIX/view
