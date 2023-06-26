@@ -12,19 +12,16 @@ skeleposerEditor.skeleposerWindow.show()
 Don't forget to add `skeleposerEditor` folder to your scripts path (or with `sys.path.append`).
 
 ## Basic workflow
-With Skeleposer Editor opened, follow the steps:
 
-1. **Create skeleposer node**.<br>
-  Each node can control large number bones (joints and transforms are supported).
-  
-3. **Create joints and add them to skeleposer**.<br>
-  You can add or remove joints any time.<br>
-  Just make sure that by removing joints you also remove these joints from pose deltas.
-  
-4. **Work with poses**. <br>
-  In practice, you work with skinCluster and poses at the same time.  
-  
-6. **Connect controls to the poses using drivers**.<br>
-  This is a convenient way for connecting controls to poses.
+1. Create a skeleton for your mesh and skin it as usual.
+2. With `Skeleposer Editor` add Skeleposer node and add joints to it.
+3. Start adding poses and paint skin weights at the same time.
+4. Refine poses, add corrective or inbetween poses when needed.
+5. Once done, add blend shapes for specified poses if required (e.g. maintain volume).
+6. Connect poses with controls using drivers.
+
+If you need to work with Skeleposer in engines, do the following:
+1. Export data to a json file within `Skeleposer Editor` (context menu `File -> Save`).
+2. Export your mesh to FBX with morph targets.
 
 Skeleposer Reference for Maya on youtube: https://www.youtube.com/watch?v=A_Lm9DGlcpE
