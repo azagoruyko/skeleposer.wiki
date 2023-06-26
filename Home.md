@@ -44,9 +44,3 @@ Skeleposer supports a lot of cool features that make the working process nice:
 
 * **Final rig is very simple**.<br>
   Actually there is a single node called skeleposer does the job. It keeps all the poses each one is very lightweight.
-
-## Skeleposer in Maya
-Go [here](https://github.com/azagoruyko/skeleposer/wiki/Maya) for more information.
-
-## Skeleposer in Unreal Engine
-Go [here](https://github.com/azagoruyko/skeleposer/wiki/Unreal-Engine) for more information.
