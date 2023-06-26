@@ -32,12 +32,14 @@ Skeleposer supports a lot of cool features that make the working process nice:
 * **Layer to your rigs**.<br>
   You can select any joint and add its hierarchy to skeleposer as a layer.<br>
   In this case new hierarchy will be created with the skeleposer attached to it.<br>
-  It's very cool thing to add some additional control over existed rigs.
+  It's very cool thing to add some additional control over existed rigs.<br>
+  [More info](https://github.com/azagoruyko/skeleposer/wiki/Maya#layering)
 
 * **Split poses tool**.<br>
   Start from a complex pose, then subdivide it to get smaller chunk poses which can be combined together.<br>
   Any time you change the base complex pose, just one-click to update smaller chunk poses!<br>
-  The cool thing here is that it supports blend shape splitting as well! Just name a target as your pose!<br>  
+  The cool thing here is that it supports blend shape splitting as well! Just name a target as your pose!<br>
+  [More info](https://github.com/azagoruyko/skeleposer/wiki/Maya#splitting-poses)
   
 * **Very fast for complex facial rigs**.<br>   
 
