@@ -24,6 +24,16 @@ If you need to work with Skeleposer in engines, do the following:
 1. Export data to a json file within `Skeleposer Editor` (context menu `File -> Save`).
 2. Export your mesh to FBX with morph targets.
 
+## Additional nodes
+There are some other nodes provided by the plugin. 
+* **stickyMatrix**.<br>
+  This node is used to make "sticky rig" for two independent transforms. It's useful for eye blink, sticky lips (zip) and other stuff.<br>
+* **blendMatrix**.<br>
+  This node can be used to *blend* two matrices with the following approach:<br>
+  a) Translation is linear.<br>
+  b) Rotation is blended with slerp.<br>
+  c) Scale is linear.<br>
+
 ## Splitting poses
 TODO
 
