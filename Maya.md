@@ -26,3 +26,5 @@ With Skeleposer Editor opened, follow the steps:
   
 6. **Connect controls to the poses using drivers**.<br>
   This is a convenient way for connecting controls to poses.
+
+Skeleposer Reference for Maya on youtube: https://www.youtube.com/watch?v=A_Lm9DGlcpE
