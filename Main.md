@@ -1,4 +1,3 @@
-## Basics
 What is **Skeleposer**?
 
 Briefly, it's like Shape Editor in Maya, but works with transforms and joints. It can be used in customization systems and facial rigs. <br>
