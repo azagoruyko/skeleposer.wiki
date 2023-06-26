@@ -1,6 +1,5 @@
 ## Installation
-Predefined module is available in `mayaModule` folder. It contains `Skeleposer Editor` and the plugin compiled for Maya 2019-2024. <br>
-Just put the content to your `MAYA_MODULE_PATH` (like `My documents/maya/modules`) and load `skeleposer.mll` from Plugin Manager in Maya.
+Predefined module is available in `mayaModule` folder. It contains `Skeleposer Editor` and the plugin compiled for Maya 2019-2024. Just put the content to your `MAYA_MODULE_PATH` (like `My documents/maya/modules`) and load `skeleposer.mll` from Plugin Manager in Maya.
 
 Once the module is loaded, run the following python script to show `Skeleposer Editor` window:
 ```python
