@@ -43,6 +43,11 @@ If you specify a blendShape node, then blend shape targets are also be split int
 To make this work make sure that blend shape targets' names match Skeleposer poses' names.
 
 ## Layering
-TODO
+![image](https://github.com/azagoruyko/skeleposer/assets/9614751/e72f623f-0766-482d-9dc1-0b51a8b697b7)
+
+You can add Skeleposer on top of the existing rigs. It works by duplicating the joint's hierarchy and connecting the older one to baseMatrices of Skeleposer. Skinning weights are transferred from older bones to the newer ones. Then you can add poses on top of the older skeleton. Don't forget to rename newer bones to avoid name clashing.
+Here is an example.
+
+![layering](https://github.com/azagoruyko/skeleposer/assets/9614751/1799fea2-b1a0-4b25-b8a1-154ffb0e01e2)
 
 Skeleposer Reference for Maya on youtube: https://www.youtube.com/watch?v=A_Lm9DGlcpE
