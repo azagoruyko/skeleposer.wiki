@@ -1,12 +1,16 @@
-* [Home](https://github.com/azagoruyko/skeleposer/wiki)
+* [**Home**](https://github.com/azagoruyko/skeleposer/wiki)
   * [Features](https://github.com/azagoruyko/skeleposer/wiki#features)
 
-* [Using in Maya](https://github.com/azagoruyko/skeleposer/wiki/Maya)
+***
+
+* [**Using in Maya**](https://github.com/azagoruyko/skeleposer/wiki/Maya)
   * [Installation](https://github.com/azagoruyko/skeleposer/wiki/Maya#installation)
   * [Basic workflow](https://github.com/azagoruyko/skeleposer/wiki/Maya#basic-workflow)
   * [Splitting poses](https://github.com/azagoruyko/skeleposer/wiki/Maya#splitting-poses)
   * [Layering](https://github.com/azagoruyko/skeleposer/wiki/Maya#layering)
 
-* [Using in Unreal Engine](https://github.com/azagoruyko/skeleposer/wiki/Unreal-Engine)
+***
+
+* [**Using in Unreal Engine**](https://github.com/azagoruyko/skeleposer/wiki/Unreal-Engine)
   * [Installation](https://github.com/azagoruyko/skeleposer/wiki/Unreal-Engine#installation)
   * [Basic workflow](https://github.com/azagoruyko/skeleposer/wiki/Unreal-Engine#basic-workflow)
