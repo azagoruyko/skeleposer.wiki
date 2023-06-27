@@ -3,11 +3,11 @@
 
 ***
 
-* [**Using in Maya**](https://github.com/azagoruyko/skeleposer/wiki/Maya)
-  * [Installation](https://github.com/azagoruyko/skeleposer/wiki/Maya#installation)
-  * [Basic workflow](https://github.com/azagoruyko/skeleposer/wiki/Maya#basic-workflow)
-  * [Splitting poses](https://github.com/azagoruyko/skeleposer/wiki/Maya#splitting-poses)
-  * [Layering](https://github.com/azagoruyko/skeleposer/wiki/Maya#layering)
+* [**Using in Maya**](https://github.com/azagoruyko/skeleposer/wiki/Using-in-Maya)
+  * [Installation](https://github.com/azagoruyko/skeleposer/wiki/Using-in-Maya#installation)
+  * [Basic workflow](https://github.com/azagoruyko/skeleposer/wiki/Using-in-Maya#basic-workflow)
+  * [Splitting poses](https://github.com/azagoruyko/skeleposer/wiki/Using-in-Maya#splitting-poses)
+  * [Layering](https://github.com/azagoruyko/skeleposer/wiki/Using-in-Maya#layering)
 
 ***
 
