@@ -14,3 +14,9 @@
 * [**Using in Unreal Engine**](https://github.com/azagoruyko/skeleposer/wiki/Using-in-Unreal-Engine)
   * [Installation](https://github.com/azagoruyko/skeleposer/wiki/Using-in-Unreal-Engine#installation)
   * [Basic workflow](https://github.com/azagoruyko/skeleposer/wiki/Using-in-Unreal-Engine#basic-workflow)
+
+***
+* [**Using in Unity**](https://github.com/azagoruyko/skeleposer/wiki/Using-in-Unity)
+  * [Installation](https://github.com/azagoruyko/skeleposer/wiki/Using-in-Unity#installation)
+  * [Basic workflow](https://github.com/azagoruyko/skeleposer/wiki/Using-in-Unity#basic-workflow)
+
