@@ -1,7 +1,7 @@
 What is **Skeleposer**?
 
 Briefly, it's like Shape Editor in Maya, but works with transforms and joints. It can be used in customization systems and facial rigs. <br>
-It's especially good for game engines and real time graphics. It can be adapted to any engine, but currently only Unreal Engine is supported.
+It's especially good for game engines and real time graphics. It can be adapted to any engine, now Unity and Unreal Engine are supported.
 
 ![image](https://github.com/azagoruyko/skeleposer/assets/9614751/93fda593-7993-4457-a36d-aa72737dff18)
 
