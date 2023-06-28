@@ -1,11 +1,13 @@
 In Unity Skeleposer works as a usual C# script attached to GameObject.
 
-![image](https://github.com/azagoruyko/skeleposer/assets/9614751/93ae4f07-ace1-4925-bc80-dfe749ae4bc7)
+![unity skeleposer](https://github.com/azagoruyko/skeleposer/assets/9614751/c2b1df34-41d5-4eb4-af29-b79697b51095)
 
 ## Installation
 In order to install Skeleposer for your project, place `Skeleposer.cs` file somewhere within your project's asset folder.
 
 `Skeleposer.cs` uses [SimpleJSON](https://github.com/Bunny83/SimpleJSON) for json parsing. Make sure it's available in your project.
+
+**Currently inbetweens are not supported.**
 
 ## Basic workflow
 1. Import FBX file of your character.
