@@ -10,8 +10,10 @@ In order to install Skeleposer for your project, place `Skeleposer.cs` file some
 **Currently inbetweens are not supported.**
 
 ## Basic workflow
+Skeleposer works on top of `Animator` attached to `GameObject` of your character. Internally, attached `Animator` became disabled during `Start()` and on each `Update()` the following chain runs: `Restore initial positions -> Animator -> Skeleposer`.
+
 1. Import FBX file of your character.
-2. Attach `Skeleposer.cs` to the root GameObject.
+2. Attach `Skeleposer.cs` to the root `GameObject`.
 3. Set `filePath` attribute to your Skeleposer json file.<br>
    Path must be relative to `Application.streamingAssetsPath`.
 3. Define poses you want to be activated.
