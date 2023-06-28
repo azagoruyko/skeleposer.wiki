@@ -1,4 +1,4 @@
-Skeleposer works as a Control Rig node in Unreal Engine.
+In Unreal Engine Skeleposer works as a Control Rig node.
 
 ![skel](https://user-images.githubusercontent.com/9614751/211027037-a869ba58-f1bd-4b78-8d97-8d11f77689ca.PNG)
 
