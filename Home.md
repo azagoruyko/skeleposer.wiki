@@ -47,7 +47,7 @@ Skeleposer supports a lot of cool features that make the working process nice:
   Actually there is a single node called skeleposer that does the job. It keeps all the poses with each one is very lightweight.
 
 Actually the whole facial rig can be just as simple as a sequence of poses. <br>
-Skeleposer can be transferred into another character as the topology doesn't matter and initial bones positions can easily be adjusted without breaking the system.
+Skeleposer can be transferred on another characters as the topology doesn't matter and initial bones positions can easily be adjusted without breaking the system.
 
 ## Versions
 Currently no versions established. The core is stable (used in production) and can be considered as v1.0.0.
