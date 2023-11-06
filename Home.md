@@ -11,7 +11,7 @@ Youtube: https://www.youtube.com/watch?v=yBulcW3-WS4
 Skeleposer supports a lot of cool features that make the working process nice:
 * **UI is very similar to Shape Editor**.
 * **Duplicate, mirror and flip poses**.<br>
-  You make a facial rig on the left side, then just duplicate & flip to mirror the rig on the right side.
+  You make a facial rig on the left side, then just duplicate and flip to mirror the rig to the right side.
   
 * **Corrective poses**.<br>
   You see some poses are combined ugly? No problem, make a corrective pose just like you do it in Shape Editor!
@@ -26,7 +26,7 @@ Skeleposer supports a lot of cool features that make the working process nice:
   You can duplicate, mirror and flip whole folders with poses.
   
 * **Two blend modes for poses, additive and replace**.<br>
-  Additive is the default mode. Replace mode can be used to replace previous transformations. <br>
+  Additive is a default mode. Replace mode can be used to replace previous transformations. <br>
   For example, such a situation occurs when you want to close wings from any position.
 
 * **Split poses tool**.<br>
@@ -35,19 +35,19 @@ Skeleposer supports a lot of cool features that make the working process nice:
   The cool thing here is that it supports blend shape splitting as well! Just name a target as your pose!<br>
   [More info](https://github.com/azagoruyko/skeleposer/wiki/Maya#splitting-poses)
 
-* **Layer to your rigs**.<br>
-  You can select any joint and add its hierarchy to skeleposer as a layer.<br>
-  In this case new hierarchy will be created with the skeleposer attached to it.<br>
+* **Layering**.<br>
+  You can select any joint and add its hierarchy to Skeleposer as a layer.<br>
+  In this case new hierarchy will be created with the Skeleposer attached to it.<br>
   It's very cool thing to add some additional control over existed rigs.<br>
   [More info](https://github.com/azagoruyko/skeleposer/wiki/Maya#layering)
   
 * **Very fast for complex facial rigs**.<br>   
 
 * **Final rig is very simple**.<br>
-  Actually there is a single node called skeleposer does the job. It keeps all the poses each one is very lightweight.
+  Actually there is a single node called skeleposer that does the job. It keeps all the poses with each one is very lightweight.
 
 Actually the whole facial rig can be just as simple as a sequence of poses. <br>
 Skeleposer can be transferred into another character as the topology doesn't matter and initial bones positions can easily be adjusted without breaking the system.
 
 ## Versions
-Currently no versions established. The core is stable (used in production) and can be considered as v1.0.0. UI is changing quite often and doesn't corrupt anything. If something incompatible published, the major version will be increased (e.g. v2.0.0).
+Currently no versions established. The core is stable (used in production) and can be considered as v1.0.0.
