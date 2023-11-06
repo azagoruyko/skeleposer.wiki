@@ -50,4 +50,4 @@ Actually the whole facial rig can be just as simple as a sequence of poses. <br>
 Skeleposer can be transferred on another characters as the topology doesn't matter and initial bones positions can easily be adjusted without breaking the system.
 
 ## Versions
-Currently no versions established. The core is stable (used in production) and can be considered as 1.0.0.
+Currently no versions established. The core is stable and can be considered as 1.0.0.
