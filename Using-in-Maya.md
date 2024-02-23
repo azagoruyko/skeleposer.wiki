@@ -4,7 +4,7 @@ Predefined module is available in `mayaModule` folder. It contains `Skeleposer E
 Once the module is loaded, run the following python script to show `Skeleposer Editor` window:
 ```python
 import skeleposerEditor
-skeleposerEditor.skeleposerWindow.show()  
+skeleposerEditor.mainWindow.show()  
 ```
 
 ### Compile from scratch
