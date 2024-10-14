@@ -1,7 +1,13 @@
+<div>
+<img src="https://img.shields.io/github/v/tag/azagoruyko/skeleposer?label=current"/>
+<img src="https://img.shields.io/github/v/release/azagoruyko/skeleposer?logoColor=green&color=green"/>
+</div>
+<br>
+
 What is **Skeleposer**?
 
 Briefly, it's like Shape Editor in Maya, but works with transforms and joints. It can be used in customization systems and facial rigs. <br>
-It's especially good for game engines and real time graphics. It can be adapted to any engine, now Unity and Unreal Engine are supported.
+It's especially good for game engines. It can be adapted to any engine, now Unity and Unreal Engine are supported.
 
 <img width="621" alt="image" src="https://github.com/azagoruyko/skeleposer/assets/9614751/bfc9a005-222a-4c60-b479-cc5a817416df">
 
@@ -48,6 +54,3 @@ Skeleposer supports a lot of cool features that make the working process nice:
 
 Actually the whole facial rig can be just as simple as a sequence of poses. <br>
 Skeleposer can be transferred on another characters as the topology doesn't matter and initial bones positions can easily be adjusted without breaking the system.
-
-## Versions
-Currently no versions established. The core is stable and can be considered as 1.0.0.
